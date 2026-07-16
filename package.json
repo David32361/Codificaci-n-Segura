@@ -1,0 +1,25 @@
+{
+  "name": "practica-seguridad-api",
+  "version": "1.0.0",
+  "description": "API HTTPS con validaciones de entrada para practica de codificacion segura.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test"
+  },
+  "keywords": [],
+  "author": "Daniel Duran",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "express-validator": "^7.3.2",
+    "helmet": "^8.3.0",
+    "selfsigned": "^5.5.0"
+  },
+  "devDependencies": {
+    "supertest": "^7.2.2"
+  }
+}
